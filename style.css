@@ -1,0 +1,45 @@
+table{
+   border-collapse: collapse;
+   width: 100%;
+}
+th{
+    background-color: darkblue;
+    text-align: left;
+}
+.badge{
+    background-color: green;
+    border-radius: 5px;
+}
+
+/* .n{
+    background-color: aquamarine;
+    border-radius: 5px;
+}
+.o{
+    border-color: aqua;
+    border-radius: 5px;
+}
+.u{
+    background-color: green;
+    border-radius: 5px;
+    border: 0px;
+}
+.t{
+    background-color: red;
+    border-radius: 5px;
+    border: 0px;
+} */
+ /* .nav{
+    background-color: gray;
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .log{
+    border: 3px solid blue;
+    border-radius: 3px;
+    width: fit-content;
+    height: fit-content;
+    padding-top: 5px;
+ } */
